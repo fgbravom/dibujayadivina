@@ -19,7 +19,7 @@ Abre <http://localhost:8080>. Comprobaciones rápidas: `curl localhost:8080/heal
 
 ## Railway
 
-El juego corre en Railway: <https://dibujayadivina-production.up.railway.app>.
+El juego corre en Railway: <https://dibujayadivina.up.railway.app>.
 
 ### Primer despliegue (una vez, a mano)
 

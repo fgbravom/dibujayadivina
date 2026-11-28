@@ -3,7 +3,7 @@
 Juego web multijugador para dibujar y adivinar palabras chilenas en familia o con amigos. Sin
 registro, sin publicidad y directo al navegador (computador o celular).
 
-**Jugar ahora:** <https://dibujayadivina-production.up.railway.app>
+**Jugar ahora:** <https://dibujayadivina.up.railway.app>
 
 ## ¿Por qué existe?
 

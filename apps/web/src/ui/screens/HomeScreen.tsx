@@ -245,7 +245,7 @@ export function HomeScreen({
         </p>
 
         <a
-          href="https://bachillerato-production.up.railway.app"
+          href="https://bachillerato.up.railway.app"
           target="_blank"
           rel="noopener"
           data-testid="sibling-game-link"
