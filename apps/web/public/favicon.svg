@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Favicon: el sticker amarillo con el lápiz del logo, con trazos gruesos para tamaños chicos. -->
+  <g transform="rotate(-6 30 30)">
+    <rect x="8" y="8" width="52" height="52" rx="14" fill="#1d2b4a" />
+    <rect x="4" y="4" width="52" height="52" rx="14" fill="#ffc83d" stroke="#1d2b4a" stroke-width="4" />
+    <g transform="translate(12 12) scale(1.5)" fill="none" stroke="#1d2b4a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 20l1-4L16.5 4.5a2.1 2.1 0 013 3L8 19l-4 1z" />
+      <path d="M14 7l3 3" />
+    </g>
+  </g>
+</svg>
