@@ -1,0 +1,116 @@
+<!doctype html>
+<!--
+  Fuente de public/og-image.png (vista previa al compartir el enlace en WhatsApp, redes, etc.).
+  Para regenerarla: abre este archivo con un navegador a 1200x630 y captura la pantalla.
+-->
+<html lang="es-CL">
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+      }
+      html,
+      body {
+        width: 1200px;
+        height: 630px;
+      }
+      body {
+        font-family: 'Nunito', 'Segoe UI', system-ui, Arial, sans-serif;
+        color: #1d2b4a;
+        background-color: #fff6e3;
+        background-image: repeating-linear-gradient(
+          to bottom,
+          transparent 0 51px,
+          #cfe0ee 51px 53px
+        );
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 56px;
+        padding-left: 40px;
+        position: relative;
+        overflow: hidden;
+      }
+      body::before {
+        content: '';
+        position: absolute;
+        left: 96px;
+        top: 0;
+        bottom: 0;
+        width: 3px;
+        background: #f3a0b0;
+      }
+      .badge {
+        width: 200px;
+        height: 200px;
+        flex: none;
+        transform: rotate(-6deg);
+        border: 8px solid #1d2b4a;
+        border-radius: 56px;
+        background: #ffc83d;
+        box-shadow: 12px 12px 0 #1d2b4a;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      h1 {
+        font-size: 90px;
+        font-weight: 900;
+        letter-spacing: -3px;
+        line-height: 1;
+        white-space: nowrap;
+      }
+      h1 span {
+        color: #c8203f;
+      }
+      p {
+        margin-top: 20px;
+        font-size: 38px;
+        font-weight: 800;
+        color: #4a5875;
+      }
+      .chips {
+        margin-top: 36px;
+        display: flex;
+        gap: 16px;
+      }
+      .chip {
+        border: 5px solid #1d2b4a;
+        border-radius: 18px;
+        padding: 8px 22px;
+        font-size: 30px;
+        font-weight: 900;
+        box-shadow: 5px 5px 0 #1d2b4a;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="badge">
+      <svg
+        width="120"
+        height="120"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="#1d2b4a"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M4 20l1-4L16.5 4.5a2.1 2.1 0 013 3L8 19l-4 1z" />
+        <path d="M14 7l3 3" />
+      </svg>
+    </div>
+    <div>
+      <h1>Dibuja <span>y</span> Adivina</h1>
+      <p>Dibuja, adivina y ríete con tus amigos</p>
+      <div class="chips">
+        <span class="chip" style="background: #d8f3e2">Perro</span>
+        <span class="chip" style="background: #d9eef5">Avión</span>
+        <span class="chip" style="background: #fde1e6">Pizza</span>
+        <span class="chip" style="background: #fff0bd">Guitarra</span>
+      </div>
+    </div>
+  </body>
+</html>
